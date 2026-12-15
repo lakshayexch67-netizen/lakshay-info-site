@@ -3,204 +3,345 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LAKSHAY BOOK STORE</title>
-<meta name="description" content="Lakshay Book Store - School, College and General Books">
+<title>Lakshay Book Store</title>
 
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{
- font-family:Arial,sans-serif;
- background:#f5f7fb;
- color:#172033;
- line-height:1.6;
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f5f7fb;color:#10264b}
+a{text-decoration:none}
+
+/* WhatsApp icon */
+.wa-icon{
+width:65px;height:65px;min-width:65px;
+border-radius:50%;background:white;
+display:inline-flex;align-items:center;
+justify-content:center;
+box-shadow:0 3px 14px #0004;
 }
-.whatsapp-top{
- display:flex;
- align-items:center;
- justify-content:center;
- gap:10px;
- background:#25D366;
- color:white;
- padding:14px;
- font-size:18px;
- font-weight:bold;
- text-decoration:none;
+.wa-icon svg{width:48px;height:48px;fill:#08c943}
+.whatsapp{
+display:inline-flex;align-items:center;
+justify-content:center;gap:13px;
+background:#08c943;color:white;
+padding:12px 24px;border-radius:60px;
+font-size:20px;font-weight:bold;
+box-shadow:0 5px 16px #0003;
+transition:.2s;
 }
-.whatsapp-logo{
- width:38px;
- height:38px;
- background:white;
- border-radius:50%;
- display:flex;
- align-items:center;
- justify-content:center;
+.whatsapp:hover{background:#009e32;transform:scale(1.04)}
+
+/* Top WhatsApp */
+.top-whatsapp{
+background:#05c943;padding:10px;
+display:flex;justify-content:center;
 }
-.whatsapp-logo svg{
- width:27px;
- height:27px;
- fill:#25D366;
+.top-whatsapp .whatsapp{
+width:96%;max-width:850px;
+background:#00ae35;font-size:22px;
 }
+
+/* Header */
 header{
- background:#102447;
- color:white;
- text-align:center;
- padding:28px 15px;
+background:#061d40;color:white;
+padding:20px 12px;
 }
-.logo{font-size:34px;font-weight:bold;color:#ffc857}
-header h2{font-size:22px;margin-top:5px}
+.brand{
+display:flex;align-items:center;
+justify-content:center;gap:16px;
+text-align:center;flex-wrap:wrap;
+}
+.book-logo{font-size:65px}
+.brand h1{
+font-size:clamp(34px,6vw,58px);
+color:#ffcf00;line-height:1;
+}
+.brand h2{font-size:clamp(22px,4vw,39px)}
+.brand p{color:#ffcf00;font-size:19px;margin-top:8px}
+.brand-wa .wa-icon{width:70px;height:70px}
+.brand-wa .wa-icon svg{width:52px;height:52px}
+
+/* Navigation */
 nav{
- background:#18365f;
- padding:13px 5px;
- text-align:center;
+background:#092c57;
+display:flex;justify-content:center;
+flex-wrap:wrap;gap:10px;padding:12px;
 }
 nav a{
- color:white;
- text-decoration:none;
- margin:0 10px;
- font-weight:bold;
+color:white;padding:12px 22px;
+font-size:18px;font-weight:bold;
+border-radius:8px;
 }
+nav a:hover{background:#ffcc00;color:#061d40}
+
+/* Home */
 .hero{
- background:linear-gradient(135deg,#17365f,#2867a8);
- color:white;
- text-align:center;
- padding:65px 18px;
+min-height:440px;padding:35px 5%;
+display:flex;align-items:center;
+justify-content:space-between;gap:25px;
+background:linear-gradient(90deg,#06172bdc,#06172b55),
+url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1600") center/cover;
+color:white;
 }
-.hero h1{font-size:34px;margin-bottom:15px}
-.hero p{font-size:18px;margin-bottom:12px}
-.btn{
- display:inline-block;
- background:#ffc857;
- color:#102447;
- padding:12px 24px;
- border-radius:7px;
- text-decoration:none;
- font-weight:bold;
- margin-top:15px;
+.hero-text{max-width:650px}
+.hero h2{font-size:clamp(32px,5vw,58px);line-height:1.12}
+.hero h2 span{color:#ffcf00}
+.hero p{font-size:21px;line-height:1.6;margin:18px 0}
+.explore{
+display:inline-block;background:#ffcc00;
+color:#061d40;padding:15px 30px;
+border-radius:40px;font-size:20px;font-weight:bold;
 }
-section{padding:40px 18px;text-align:center}
-section h2{
- color:#17365f;
- font-size:27px;
- margin-bottom:20px;
+.hero-wa{
+text-align:center;min-width:220px;
 }
-.cards{
- display:flex;
- flex-wrap:wrap;
- justify-content:center;
- gap:18px;
+.hero-wa .wa-icon{
+width:190px;height:190px;
+border:8px solid white;
+box-shadow:0 0 30px #00ff66;
 }
-.card{
- background:white;
- width:260px;
- padding:25px 18px;
- border-radius:12px;
- box-shadow:0 3px 14px #0001;
+.hero-wa .wa-icon svg{width:140px;height:140px}
+.hero-wa p{font-size:22px;font-weight:bold;margin:12px 0}
+.hero-wa .whatsapp{font-size:18px}
+
+/* Discount poster */
+.offer{
+padding:18px 12px;
+background:#ffcc00;
 }
-.card .emoji{font-size:42px}
-.card h3{color:#17365f;margin:10px 0}
-.about{background:white}
-.contact{background:#eaf1fb}
-.contact p{margin:10px}
+.offer-banner{
+max-width:1200px;margin:auto;
+min-height:145px;
+background:linear-gradient(110deg,#ff1717,#c90000);
+border:7px solid #ffed00;
+box-shadow:0 5px 15px #0003;
+display:flex;align-items:center;
+justify-content:center;gap:22px;
+padding:18px;
+text-align:center;
+}
+.offer-banner h2{
+font-size:clamp(28px,5vw,55px);
+color:white;font-weight:900;
+text-shadow:3px 3px #660000;
+}
+.offer-banner strong{
+font-size:clamp(38px,7vw,75px);
+color:#ffed00;
+white-space:nowrap;
+}
+
+/* About */
+.about{
+padding:35px 20px;text-align:center;
+background:white;
+}
+.section-title{
+font-size:34px;margin-bottom:15px;
+color:#09264d;
+}
+.about p{font-size:19px;line-height:1.7}
+
+/* Book categories */
+.books{padding:35px 15px;background:#f7f8fb;text-align:center}
+.book-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;max-width:1100px;margin:22px auto 0;
+}
+.book-card{
+background:white;padding:25px 12px;
+border-radius:20px;
+box-shadow:0 4px 15px #0002;
+}
+.book-card .emoji{font-size:65px}
+.book-card h3{font-size:25px;margin:12px 0}
+.book-card p{font-size:19px}
+
+/* Contact */
+.contact{
+padding:35px 15px;text-align:center;
+background:#dceeff;border-radius:22px;
+margin:15px;
+}
+.contact h2{font-size:38px;margin-bottom:12px}
+.contact p{font-size:20px;margin-bottom:15px}
+.contact .whatsapp{
+font-size:24px;padding:14px 30px;
+}
+.contact .wa-icon{width:78px;height:78px}
+.contact .wa-icon svg{width:58px;height:58px}
+
+/* Footer */
 footer{
- background:#102447;
- color:white;
- text-align:center;
- padding:25px 15px;
+background:#061d40;color:white;
+padding:25px 12px;text-align:center;
+font-size:17px;
 }
-footer a{color:#ffc857}
-@media(max-width:500px){
- .hero h1{font-size:27px}
- nav a{margin:0 6px;font-size:14px}
+footer a{color:#ffcf00;font-weight:bold}
+
+/* Mobile */
+@media(max-width:700px){
+.brand{gap:9px}
+.book-logo{font-size:42px}
+.brand-wa .wa-icon{width:55px;height:55px;min-width:55px}
+.brand-wa .wa-icon svg{width:40px;height:40px}
+.top-whatsapp .whatsapp{font-size:17px}
+.top-whatsapp .wa-icon{width:53px;height:53px;min-width:53px}
+.top-whatsapp .wa-icon svg{width:40px;height:40px}
+nav{gap:3px}
+nav a{font-size:15px;padding:10px 12px}
+.hero{
+flex-direction:column;text-align:center;
+padding:35px 18px;gap:25px;
+}
+.hero p{font-size:18px}
+.hero-wa .wa-icon{width:155px;height:155px}
+.hero-wa .wa-icon svg{width:110px;height:110px}
+.hero-wa{min-width:0}
+.offer-banner{flex-direction:column;gap:5px}
+.offer-banner h2{font-size:34px}
+.offer-banner strong{font-size:55px}
+.book-grid{grid-template-columns:1fr;gap:15px}
+.book-card{padding:20px}
+.contact .whatsapp{font-size:18px;padding:12px 16px}
+.contact .wa-icon{width:60px;height:60px;min-width:60px}
+.contact .wa-icon svg{width:45px;height:45px}
 }
 </style>
 </head>
 
 <body>
 
-<!-- TOP WHATSAPP BUTTON -->
-<a class="whatsapp-top"
- href="https://wa.me/918766340703"
- target="_blank"
- rel="noopener noreferrer">
+<!-- WhatsApp SVG Icon -->
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="wa" viewBox="0 0 32 32">
+<path d="M16.04 2.01A13.94 13.94 0 0 0 4.1 23.15L2.2 30l7.02-1.84A13.98 13.98 0 1 0 16.04 2.01zm0 25.45c-2.1 0-4.16-.56-5.96-1.62l-.43-.26-4.17 1.1 1.12-4.06-.28-.44a11.48 11.48 0 1 1 9.72 5.28zm6.3-8.6c-.35-.17-2.08-1.03-2.4-1.15-.32-.12-.55-.17-.78.17-.23.35-.9 1.15-1.1 1.38-.2.23-.4.26-.75.09-.35-.17-1.48-.55-2.82-1.75-1.04-.93-1.75-2.08-1.95-2.43-.2-.35-.02-.54.15-.71.16-.15.35-.4.52-.6.17-.2.23-.35.35-.58.12-.23.06-.43-.03-.6-.09-.17-.78-1.88-1.07-2.57-.28-.67-.57-.58-.78-.59h-.66c-.23 0-.6.09-.92.43-.32.35-1.2 1.18-1.2 2.88s1.23 3.34 1.4 3.57c.17.23 2.42 3.7 5.87 5.19.82.35 1.46.57 1.96.73.82.26 1.57.22 2.16.13.66-.1 2.08-.85 2.37-1.67.29-.83.29-1.53.2-1.68-.08-.14-.31-.23-.66-.4z"/>
+</symbol>
+</svg>
 
- <span class="whatsapp-logo">
-  <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
-   <path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.8 6.4L3 29l6.8-1.8A13 13 0 1 0 16 3zm0 23.5c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4A10.5 10.5 0 1 1 16 26.5zm5.8-7.9c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.2 3.2c.2.2 2.2 3.4 5.4 4.7.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2.1-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.5z"/>
-  </svg>
- </span>
-
- WhatsApp पर संपर्क करें
+<!-- Top WhatsApp Button -->
+<div class="top-whatsapp">
+<a class="whatsapp" href="https://wa.me/918766340703" target="_blank">
+<span class="wa-icon">
+<svg><use href="#wa"/></svg>
+</span>
+WhatsApp पर संपर्क करें
 </a>
-
-<header>
- <div class="logo">📚 LAKSHAY</div>
- <h2>BOOK STORE</h2>
- <p>Welcome to Our Book Store</p>
-</header>
-
-<nav>
- <a href="#home">Home</a>
- <a href="#about">About</a>
- <a href="#books">Books</a>
- <a href="#contact">Contact</a>
-</nav>
-
-<div class="hero" id="home">
- <h1>Welcome to Lakshay Book Store</h1>
- <p>आपका स्वागत है हमारी बुक स्टोर वेबसाइट पर।</p>
- <p>अपनी पसंद की किताबें खोजें और जानकारी प्राप्त करें।</p>
- <a class="btn" href="#books">Explore Books</a>
 </div>
 
+<!-- Header -->
+<header>
+<div class="brand">
+<div class="book-logo">📚</div>
+<div>
+<h1>LAKSHAY</h1>
+<h2>BOOK STORE</h2>
+<p>Welcome to Our Book Store</p>
+</div>
+<a class="brand-wa" href="https://wa.me/918766340703" target="_blank">
+<span class="wa-icon"><svg><use href="#wa"/></svg></span>
+</a>
+</div>
+</header>
+
+<!-- Navigation -->
+<nav>
+<a href="#home">⌂ Home</a>
+<a href="#about">About</a>
+<a href="#books">Books</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- Home -->
+<section class="hero" id="home">
+<div class="hero-text">
+<h2>Welcome to<br><span>Lakshay Book Store</span></h2>
+<p>
+आपका स्वागत है हमारी बुक स्टोर वेबसाइट पर।<br>
+अपनी पसंद की किताबें खोजें और जानकारी प्राप्त करें।
+</p>
+<a class="explore" href="#books">Explore Books →</a>
+</div>
+
+<div class="hero-wa">
+<a href="https://wa.me/918766340703" target="_blank">
+<span class="wa-icon">
+<svg><use href="#wa"/></svg>
+</span>
+</a>
+<p>किताबों की जानकारी और ऑर्डर के लिए</p>
+<a class="whatsapp" href="https://wa.me/918766340703" target="_blank">
+WhatsApp पर संपर्क करें
+</a>
+</div>
+</section>
+
+<!-- 12% OFF Poster: Home ke turant neeche -->
+<section class="offer">
+<div class="offer-banner">
+<h2>LAKSHAY BOOK</h2>
+<strong>12% OFF</strong>
+</div>
+</section>
+
+<!-- About -->
 <section class="about" id="about">
- <h2>About Us</h2>
- <p>
-  Lakshay Book Store में आपका स्वागत है।<br>
-  हमारा उद्देश्य पाठकों तक अच्छी और उपयोगी किताबें पहुँचाना है।
- </p>
+<h2 class="section-title">About Us</h2>
+<p>
+Lakshay Book Store में आपका स्वागत है।<br>
+यहाँ स्कूल, कॉलेज और सामान्य ज्ञान की किताबों की जानकारी प्राप्त करें।
+</p>
 </section>
 
-<section id="books">
- <h2>Our Book Categories</h2>
- <div class="cards">
+<!-- Books -->
+<section class="books" id="books">
+<h2 class="section-title">Our Book Categories</h2>
 
-  <div class="card">
-   <div class="emoji">📘</div>
-   <h3>School Books</h3>
-   <p>स्कूल की किताबें</p>
-  </div>
+<div class="book-grid">
+<div class="book-card">
+<div class="emoji">📘</div>
+<h3>School Books</h3>
+<p>स्कूल की किताबें</p>
+</div>
 
-  <div class="card">
-   <div class="emoji">📗</div>
-   <h3>College Books</h3>
-   <p>कॉलेज की किताबें</p>
-  </div>
+<div class="book-card">
+<div class="emoji">🎓</div>
+<h3>College Books</h3>
+<p>कॉलेज की किताबें</p>
+</div>
 
-  <div class="card">
-   <div class="emoji">📙</div>
-   <h3>General Books</h3>
-   <p>सामान्य ज्ञान और अन्य पुस्तकें</p>
-  </div>
-
- </div>
+<div class="book-card">
+<div class="emoji">📚</div>
+<h3>General Books</h3>
+<p>सामान्य ज्ञान और अन्य पुस्तकें</p>
+</div>
+</div>
 </section>
 
+<!-- Contact -->
 <section class="contact" id="contact">
- <h2>Contact Us</h2>
- <p>किताबों की जानकारी के लिए हमसे संपर्क करें।</p>
- <p><strong>WhatsApp: 8766340703</strong></p>
- <a class="btn"
- href="https://wa.me/918766340703"
- target="_blank"
- rel="noopener noreferrer">
- WhatsApp पर संपर्क करें
- </a>
+<h2>Contact Us</h2>
+<p>किताबों की जानकारी और ऑर्डर के लिए हमसे संपर्क करें।</p>
+
+<a class="whatsapp" href="https://wa.me/918766340703" target="_blank">
+<span class="wa-icon">
+<svg><use href="#wa"/></svg>
+</span>
+WhatsApp पर संपर्क करें
+</a>
+
+<p style="margin-top:18px;font-weight:bold">
+WhatsApp: 8766340703
+</p>
 </section>
 
+<!-- Footer -->
 <footer>
- <p>© 2026 LAKSHAY BOOK STORE</p>
- <p>All Rights Reserved</p>
- <p><a href="#home">Back to Top</a></p>
+<p>© 2026 LAKSHAY BOOK STORE | All Rights Reserved</p>
+<p style="margin-top:12px">
+<a href="#home">Back to Top ↑</a>
+</p>
 </footer>
 
 </body>

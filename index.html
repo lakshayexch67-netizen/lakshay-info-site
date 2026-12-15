@@ -3,41 +3,134 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lakshay</title>
+<title>Lakshay Book Store</title>
 <style>
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f5f5f5;
-  text-align: center;
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f5f7fb;
+ color:#172033;
 }
-header {
-  background: #14213d;
-  color: white;
-  padding: 35px 15px;
+header{
+ background:#102447;
+ color:white;
+ padding:25px 15px;
+ text-align:center;
 }
-main {
-  padding: 40px 20px;
+.logo{font-size:30px;font-weight:bold;color:#ffc857}
+header p{margin:8px 0}
+nav{
+ background:#18365f;
+ padding:13px;
+ text-align:center;
 }
-h1 { color: #fca311; }
-footer {
-  background: #14213d;
-  color: white;
-  padding: 20px;
+nav a{
+ color:white;text-decoration:none;
+ margin:0 10px;font-weight:bold;
 }
+.hero{
+ padding:65px 20px;
+ text-align:center;
+ background:linear-gradient(135deg,#17365f,#2867a8);
+ color:white;
+}
+.hero h1{font-size:36px;margin:0 0 15px}
+.hero p{font-size:18px;line-height:1.6}
+.btn{
+ display:inline-block;
+ background:#ffc857;
+ color:#102447;
+ padding:13px 24px;
+ border-radius:7px;
+ text-decoration:none;
+ font-weight:bold;
+ margin-top:12px;
+}
+section{padding:35px 18px;text-align:center}
+h2{color:#17365f}
+.cards{
+ display:flex;flex-wrap:wrap;
+ justify-content:center;gap:18px;
+}
+.card{
+ background:white;
+ width:260px;
+ padding:22px;
+ border-radius:12px;
+ box-shadow:0 3px 14px #0001;
+}
+.card h3{color:#17365f}
+footer{
+ background:#102447;
+ color:white;
+ padding:25px;
+ text-align:center;
+}
+footer a{color:#ffc857}
 </style>
 </head>
 <body>
+
 <header>
-  <h1>Lakshay</h1>
-  <p>Welcome to our official website</p>
+ <div class="logo">📚 LAKSHAY</div>
+ <h2 style="color:white">BOOK STORE</h2>
+ <p>Welcome to Our Book Store</p>
 </header>
-<main>
-  <h2>हमारी वेबसाइट पर आपका स्वागत है</h2>
-  <p>यहाँ हमारी वैध सेवाओं और व्यवसाय की सामान्य जानकारी उपलब्ध होगी।</p>
-</main>
+
+<nav>
+ <a href="#home">Home</a>
+ <a href="#about">About</a>
+ <a href="#books">Books</a>
+ <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+ <h1>Welcome to Lakshay Book Store</h1>
+ <p>आपका स्वागत है हमारी बुक स्टोर वेबसाइट पर।</p>
+ <p>अपनी पसंद की किताबें खोजें और हमसे संपर्क करें।</p>
+ <a class="btn" href="#books">Explore Books</a>
+</div>
+
+<section id="about">
+ <h2>About Us</h2>
+ <p>Lakshay Book Store में आपका स्वागत है।<br>
+ हमारा उद्देश्य पाठकों तक अच्छी किताबें पहुँचाना है।</p>
+</section>
+
+<section id="books">
+ <h2>Our Book Categories</h2>
+ <div class="cards">
+  <div class="card">
+   <h3>📘 School Books</h3>
+   <p>स्कूल की किताबें</p>
+  </div>
+  <div class="card">
+   <h3>📗 College Books</h3>
+   <p>कॉलेज की किताबें</p>
+  </div>
+  <div class="card">
+   <h3>📙 General Books</h3>
+   <p>सामान्य ज्ञान और अन्य पुस्तकें</p>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <h2>Contact Us</h2>
+ <p>हमसे किताबों की जानकारी के लिए संपर्क करें।</p>
+ <p>WhatsApp: 8766340703</p>
+ <a class="btn"
+ href="https://wa.me/918766340703">
+ WhatsApp पर संपर्क करें
+ </a>
+</section>
+
 <footer>
-  © 2026 Lakshay
+ <p>© 2026 Lakshay Book Store</p>
+ <p>All Rights Reserved</p>
+ <p><a href="#home">Back to Top</a></p>
 </footer>
+
 </body>
 </html>

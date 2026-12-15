@@ -1,348 +1,218 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lakshay Book Store</title>
+<title>Lakshay Exchange Photography</title>
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#f5f7fb;color:#10264b}
+body{background:#101010;color:#fff}
 a{text-decoration:none}
-
-/* WhatsApp icon */
-.wa-icon{
-width:65px;height:65px;min-width:65px;
-border-radius:50%;background:white;
-display:inline-flex;align-items:center;
-justify-content:center;
-box-shadow:0 3px 14px #0004;
-}
-.wa-icon svg{width:48px;height:48px;fill:#08c943}
-.whatsapp{
-display:inline-flex;align-items:center;
-justify-content:center;gap:13px;
-background:#08c943;color:white;
-padding:12px 24px;border-radius:60px;
-font-size:20px;font-weight:bold;
-box-shadow:0 5px 16px #0003;
-transition:.2s;
-}
-.whatsapp:hover{background:#009e32;transform:scale(1.04)}
-
-/* Top WhatsApp */
-.top-whatsapp{
-background:#05c943;padding:10px;
-display:flex;justify-content:center;
-}
-.top-whatsapp .whatsapp{
-width:96%;max-width:850px;
-background:#00ae35;font-size:22px;
-}
-
-/* Header */
-header{
-background:#061d40;color:white;
-padding:20px 12px;
-}
-.brand{
-display:flex;align-items:center;
-justify-content:center;gap:16px;
-text-align:center;flex-wrap:wrap;
-}
-.book-logo{font-size:65px}
-.brand h1{
-font-size:clamp(34px,6vw,58px);
-color:#ffcf00;line-height:1;
-}
-.brand h2{font-size:clamp(22px,4vw,39px)}
-.brand p{color:#ffcf00;font-size:19px;margin-top:8px}
-.brand-wa .wa-icon{width:70px;height:70px}
-.brand-wa .wa-icon svg{width:52px;height:52px}
-
-/* Navigation */
-nav{
-background:#092c57;
-display:flex;justify-content:center;
-flex-wrap:wrap;gap:10px;padding:12px;
-}
-nav a{
-color:white;padding:12px 22px;
-font-size:18px;font-weight:bold;
-border-radius:8px;
-}
-nav a:hover{background:#ffcc00;color:#061d40}
-
-/* Home */
-.hero{
-min-height:440px;padding:35px 5%;
-display:flex;align-items:center;
-justify-content:space-between;gap:25px;
-background:linear-gradient(90deg,#06172bdc,#06172b55),
-url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1600") center/cover;
-color:white;
-}
-.hero-text{max-width:650px}
-.hero h2{font-size:clamp(32px,5vw,58px);line-height:1.12}
-.hero h2 span{color:#ffcf00}
-.hero p{font-size:21px;line-height:1.6;margin:18px 0}
-.explore{
-display:inline-block;background:#ffcc00;
-color:#061d40;padding:15px 30px;
-border-radius:40px;font-size:20px;font-weight:bold;
-}
-.hero-wa{
-text-align:center;min-width:220px;
-}
-.hero-wa .wa-icon{
-width:190px;height:190px;
-border:8px solid white;
-box-shadow:0 0 30px #00ff66;
-}
-.hero-wa .wa-icon svg{width:140px;height:140px}
-.hero-wa p{font-size:22px;font-weight:bold;margin:12px 0}
-.hero-wa .whatsapp{font-size:18px}
-
-/* Discount poster */
-.offer{
-padding:18px 12px;
-background:#ffcc00;
-}
-.offer-banner{
-max-width:1200px;margin:auto;
-min-height:145px;
-background:linear-gradient(110deg,#ff1717,#c90000);
-border:7px solid #ffed00;
-box-shadow:0 5px 15px #0003;
-display:flex;align-items:center;
-justify-content:center;gap:22px;
-padding:18px;
-text-align:center;
-}
-.offer-banner h2{
-font-size:clamp(28px,5vw,55px);
-color:white;font-weight:900;
-text-shadow:3px 3px #660000;
-}
-.offer-banner strong{
-font-size:clamp(38px,7vw,75px);
-color:#ffed00;
-white-space:nowrap;
-}
-
-/* About */
-.about{
-padding:35px 20px;text-align:center;
-background:white;
-}
-.section-title{
-font-size:34px;margin-bottom:15px;
-color:#09264d;
-}
-.about p{font-size:19px;line-height:1.7}
-
-/* Book categories */
-.books{padding:35px 15px;background:#f7f8fb;text-align:center}
-.book-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:20px;max-width:1100px;margin:22px auto 0;
-}
-.book-card{
-background:white;padding:25px 12px;
-border-radius:20px;
-box-shadow:0 4px 15px #0002;
-}
-.book-card .emoji{font-size:65px}
-.book-card h3{font-size:25px;margin:12px 0}
-.book-card p{font-size:19px}
-
-/* Contact */
-.contact{
-padding:35px 15px;text-align:center;
-background:#dceeff;border-radius:22px;
-margin:15px;
-}
-.contact h2{font-size:38px;margin-bottom:12px}
-.contact p{font-size:20px;margin-bottom:15px}
-.contact .whatsapp{
-font-size:24px;padding:14px 30px;
-}
-.contact .wa-icon{width:78px;height:78px}
-.contact .wa-icon svg{width:58px;height:58px}
-
-/* Footer */
-footer{
-background:#061d40;color:white;
-padding:25px 12px;text-align:center;
-font-size:17px;
-}
-footer a{color:#ffcf00;font-weight:bold}
-
-/* Mobile */
-@media(max-width:700px){
-.brand{gap:9px}
-.book-logo{font-size:42px}
-.brand-wa .wa-icon{width:55px;height:55px;min-width:55px}
-.brand-wa .wa-icon svg{width:40px;height:40px}
-.top-whatsapp .whatsapp{font-size:17px}
-.top-whatsapp .wa-icon{width:53px;height:53px;min-width:53px}
-.top-whatsapp .wa-icon svg{width:40px;height:40px}
-nav{gap:3px}
-nav a{font-size:15px;padding:10px 12px}
-.hero{
-flex-direction:column;text-align:center;
-padding:35px 18px;gap:25px;
-}
-.hero p{font-size:18px}
-.hero-wa .wa-icon{width:155px;height:155px}
-.hero-wa .wa-icon svg{width:110px;height:110px}
-.hero-wa{min-width:0}
-.offer-banner{flex-direction:column;gap:5px}
-.offer-banner h2{font-size:34px}
-.offer-banner strong{font-size:55px}
-.book-grid{grid-template-columns:1fr;gap:15px}
-.book-card{padding:20px}
-.contact .whatsapp{font-size:18px;padding:12px 16px}
-.contact .wa-icon{width:60px;height:60px;min-width:60px}
-.contact .wa-icon svg{width:45px;height:45px}
+.topbar{background:#087d3c;text-align:center;padding:12px;font-weight:bold}
+.topbar a{color:white}
+header{background:#080808;padding:20px 12px;text-align:center;border-bottom:1px solid #b58a20}
+header h1{font-size:30px;color:#f5c928;letter-spacing:2px}
+header p{color:#ddd;margin-top:6px}
+.hero{min-height:390px;padding:70px 20px;background:linear-gradient(90deg,#000d,#0004),url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1600') center/cover;display:flex;align-items:center}
+.hero-content{max-width:650px}
+.hero h2{font-size:42px;margin-bottom:15px}
+.hero h2 span{color:#ffd52a}
+.hero p{font-size:19px;line-height:1.6;margin-bottom:20px}
+.btn{display:inline-block;background:#13a64e;color:white;padding:14px 24px;border-radius:30px;font-weight:bold;margin:6px}
+.btn:hover{background:#087d3c}
+section{padding:45px 18px;text-align:center}
+.section-title{font-size:30px;margin-bottom:25px;color:#f5ca30}
+.home p{line-height:1.7;color:#ddd}
+.offer{margin:20px 15px;padding:30px 10px;background:linear-gradient(120deg,#9d0000,#efb500,#9d0000);border:4px solid #f8d65b;border-radius:14px;text-align:center}
+.offer h2{font-size:28px}
+.offer h3{font-size:55px;color:#ffe32b;margin-top:8px}
+.services{background:#171717}
+.service-grid{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.service-card{background:#252525;border-radius:13px;overflow:hidden;border:1px solid #a98625}
+.service-card img{width:100%;height:210px;object-fit:cover;display:block}
+.service-card h3{padding:17px 8px;color:#ffd52a}
+.service-card p{padding:0 14px 18px;color:#ddd;line-height:1.5}
+.booking{background:linear-gradient(135deg,#191919,#343027)}
+.booking p{line-height:1.7;color:#eee;margin:10px auto;max-width:600px}
+.reviews{background:#111}
+.review-grid{max-width:900px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.review-card{background:#242424;border:1px solid #8d7025;border-radius:12px;padding:23px;text-align:left}
+.review-card h3{color:#f5ca30;margin-bottom:10px}
+.stars{color:#ffc928;font-size:22px;margin-bottom:12px}
+.review-card p{line-height:1.6;color:#eee}
+.review-card small{display:block;margin-top:12px;color:#aaa}
+.feedback{background:#f3f3f3;color:#222}
+.feedback .section-title{color:#9b7100}
+.feedback-form{max-width:520px;margin:auto;background:white;padding:24px;border-radius:13px;text-align:left;box-shadow:0 3px 15px #0001}
+.feedback-form label{display:block;font-weight:bold;margin:13px 0 7px}
+.feedback-form input,.feedback-form select,.feedback-form textarea{width:100%;padding:13px;border:1px solid #ccc;border-radius:7px;font-size:16px}
+.feedback-form textarea{height:110px;resize:vertical}
+.feedback-form button{width:100%;margin-top:18px;padding:14px;border:0;border-radius:25px;background:#128c50;color:white;font-size:17px;font-weight:bold;cursor:pointer}
+.contact{background:#181818}
+.contact p{color:#ddd;line-height:1.7}
+footer{background:#050505;text-align:center;padding:25px 12px;border-top:1px solid #9b7927}
+footer h3{color:#f5ca30;margin-bottom:10px}
+footer p{color:#ccc;margin:7px}
+.float-wa{position:fixed;right:17px;bottom:18px;width:62px;height:62px;background:#25d366;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:34px;color:white;box-shadow:0 3px 15px #0008;z-index:99}
+@media(max-width:600px){
+.hero{min-height:330px;padding:45px 18px}
+.hero h2{font-size:32px}
+.hero p{font-size:16px}
+header h1{font-size:25px}
+.offer h3{font-size:43px}
 }
 </style>
 </head>
 
 <body>
 
-<!-- WhatsApp SVG Icon -->
-<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
-<symbol id="wa" viewBox="0 0 32 32">
-<path d="M16.04 2.01A13.94 13.94 0 0 0 4.1 23.15L2.2 30l7.02-1.84A13.98 13.98 0 1 0 16.04 2.01zm0 25.45c-2.1 0-4.16-.56-5.96-1.62l-.43-.26-4.17 1.1 1.12-4.06-.28-.44a11.48 11.48 0 1 1 9.72 5.28zm6.3-8.6c-.35-.17-2.08-1.03-2.4-1.15-.32-.12-.55-.17-.78.17-.23.35-.9 1.15-1.1 1.38-.2.23-.4.26-.75.09-.35-.17-1.48-.55-2.82-1.75-1.04-.93-1.75-2.08-1.95-2.43-.2-.35-.02-.54.15-.71.16-.15.35-.4.52-.6.17-.2.23-.35.35-.58.12-.23.06-.43-.03-.6-.09-.17-.78-1.88-1.07-2.57-.28-.67-.57-.58-.78-.59h-.66c-.23 0-.6.09-.92.43-.32.35-1.2 1.18-1.2 2.88s1.23 3.34 1.4 3.57c.17.23 2.42 3.7 5.87 5.19.82.35 1.46.57 1.96.73.82.26 1.57.22 2.16.13.66-.1 2.08-.85 2.37-1.67.29-.83.29-1.53.2-1.68-.08-.14-.31-.23-.66-.4z"/>
-</symbol>
-</svg>
-
-<!-- Top WhatsApp Button -->
-<div class="top-whatsapp">
-<a class="whatsapp" href="https://wa.me/918766340703" target="_blank">
-<span class="wa-icon">
-<svg><use href="#wa"/></svg>
-</span>
-WhatsApp पर संपर्क करें
-</a>
+<div class="topbar">
+<a href="https://wa.me/918766340703">🟢 WhatsApp: 8766340703</a>
 </div>
 
-<!-- Header -->
 <header>
-<div class="brand">
-<div class="book-logo">📚</div>
-<div>
-<h1>LAKSHAY</h1>
-<h2>BOOK STORE</h2>
-<p>Welcome to Our Book Store</p>
-</div>
-<a class="brand-wa" href="https://wa.me/918766340703" target="_blank">
-<span class="wa-icon"><svg><use href="#wa"/></svg></span>
-</a>
-</div>
+<h1>📷 LAKSHAY EXCHANGE</h1>
+<p>Photography | Creativity | Memories</p>
 </header>
 
-<!-- Navigation -->
-<nav>
-<a href="#home">⌂ Home</a>
-<a href="#about">About</a>
-<a href="#books">Books</a>
-<a href="#contact">Contact</a>
-</nav>
-
-<!-- Home -->
-<section class="hero" id="home">
-<div class="hero-text">
-<h2>Welcome to<br><span>Lakshay Book Store</span></h2>
-<p>
-आपका स्वागत है हमारी बुक स्टोर वेबसाइट पर।<br>
-अपनी पसंद की किताबें खोजें और जानकारी प्राप्त करें।
-</p>
-<a class="explore" href="#books">Explore Books →</a>
+<div class="hero">
+<div class="hero-content">
+<h2>Welcome to <span>Lakshay Exchange</span></h2>
+<p>Capture your beautiful moments with creative photography. Make every memory special!</p>
+<a class="btn" href="https://wa.me/918766340703?text=Hello%20Lakshay%20Exchange%2C%20I%20want%20to%20enquire%20about%20photography.">🟢 WhatsApp Now</a>
+</div>
 </div>
 
-<div class="hero-wa">
-<a href="https://wa.me/918766340703" target="_blank">
-<span class="wa-icon">
-<svg><use href="#wa"/></svg>
-</span>
-</a>
-<p>किताबों की जानकारी और ऑर्डर के लिए</p>
-<a class="whatsapp" href="https://wa.me/918766340703" target="_blank">
-WhatsApp पर संपर्क करें
-</a>
+<section class="home" id="home">
+<h2 class="section-title">Welcome to Our Studio</h2>
+<p>Beautiful photography for your most precious moments.<br>
+Let's make your memories unforgettable!</p>
+</section>
+
+<div class="offer">
+<h2>LAKSHAY EXCHANGE</h2>
+<h3>12% OFF</h3>
+</div>
+
+<section class="services" id="services">
+<h2 class="section-title">Our Photography Services</h2>
+
+<div class="service-grid">
+
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700" alt="Wedding Photography">
+<h3>Wedding Photography</h3>
+<p>Beautiful captures of your special wedding moments.</p>
+</div>
+
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=700" alt="Couple Photography">
+<h3>Couple Photography</h3>
+<p>Creative and lovely couple photoshoots.</p>
+</div>
+
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700" alt="Portrait Photography">
+<h3>Portrait Photography</h3>
+<p>Beautiful portraits that capture your personality.</p>
+</div>
+
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=700" alt="Event Photography">
+<h3>Event Photography</h3>
+<p>Capture every memorable event and celebration.</p>
+</div>
+
 </div>
 </section>
 
-<!-- 12% OFF Poster: Home ke turant neeche -->
-<section class="offer">
-<div class="offer-banner">
-<h2>LAKSHAY BOOK</h2>
-<strong>12% OFF</strong>
+<section class="booking" id="booking">
+<h2 class="section-title">BOOKING ENQUIRY</h2>
+<h3>LET'S TALK ABOUT YOUR SHOOT</h3>
+<p>Have an idea for a photoshoot? Contact us and let's create something special.</p>
+<a class="btn" href="https://wa.me/918766340703?text=Hello%2C%20I%20want%20to%20make%20a%20photography%20booking.">🟢 Enquire on WhatsApp</a>
+</section>
+
+<section class="reviews">
+<h2 class="section-title">Customer Reviews</h2>
+<div class="review-grid">
+
+<div class="review-card">
+<h3>Wedding Photography</h3>
+<div class="stars">★★★★★</div>
+<p>“Beautiful photography! हर खास पल को बहुत खूबसूरती से कैप्चर किया।”</p>
+<small>— Sample Customer Review</small>
+</div>
+
+<div class="review-card">
+<h3>Couple Photography</h3>
+<div class="stars">★★★★★</div>
+<p>“Amazing experience! Photos बहुत शानदार आईं और पूरा शूट यादगार रहा।”</p>
+<small>— Sample Customer Review</small>
+</div>
+
 </div>
 </section>
 
-<!-- About -->
-<section class="about" id="about">
-<h2 class="section-title">About Us</h2>
-<p>
-Lakshay Book Store में आपका स्वागत है।<br>
-यहाँ स्कूल, कॉलेज और सामान्य ज्ञान की किताबों की जानकारी प्राप्त करें।
-</p>
+<section class="feedback" id="feedback">
+<h2 class="section-title">Share Your Feedback</h2>
+<p>We would love to hear your experience!</p>
+
+<form class="feedback-form" onsubmit="sendFeedback(event)">
+<label for="customerName">Your Name</label>
+<input id="customerName" type="text" placeholder="Enter your name" required>
+
+<label for="rating">Your Rating</label>
+<select id="rating" required>
+<option value="">Select Rating</option>
+<option value="5 Stars">⭐⭐⭐⭐⭐ Excellent</option>
+<option value="4 Stars">⭐⭐⭐⭐ Very Good</option>
+<option value="3 Stars">⭐⭐⭐ Good</option>
+<option value="2 Stars">⭐⭐ Fair</option>
+<option value="1 Star">⭐ Needs Improvement</option>
+</select>
+
+<label for="message">Your Feedback</label>
+<textarea id="message" placeholder="Write your feedback here..." required></textarea>
+
+<button type="submit">Submit Feedback</button>
+</form>
 </section>
 
-<!-- Books -->
-<section class="books" id="books">
-<h2 class="section-title">Our Book Categories</h2>
-
-<div class="book-grid">
-<div class="book-card">
-<div class="emoji">📘</div>
-<h3>School Books</h3>
-<p>स्कूल की किताबें</p>
-</div>
-
-<div class="book-card">
-<div class="emoji">🎓</div>
-<h3>College Books</h3>
-<p>कॉलेज की किताबें</p>
-</div>
-
-<div class="book-card">
-<div class="emoji">📚</div>
-<h3>General Books</h3>
-<p>सामान्य ज्ञान और अन्य पुस्तकें</p>
-</div>
-</div>
-</section>
-
-<!-- Contact -->
 <section class="contact" id="contact">
-<h2>Contact Us</h2>
-<p>किताबों की जानकारी और ऑर्डर के लिए हमसे संपर्क करें।</p>
-
-<a class="whatsapp" href="https://wa.me/918766340703" target="_blank">
-<span class="wa-icon">
-<svg><use href="#wa"/></svg>
-</span>
-WhatsApp पर संपर्क करें
-</a>
-
-<p style="margin-top:18px;font-weight:bold">
-WhatsApp: 8766340703
-</p>
+<h2 class="section-title">Contact Us</h2>
+<p>For bookings and enquiries, connect with us on WhatsApp.</p>
+<a class="btn" href="https://wa.me/918766340703">🟢 Chat on WhatsApp</a>
 </section>
 
-<!-- Footer -->
 <footer>
-<p>© 2026 LAKSHAY BOOK STORE | All Rights Reserved</p>
-<p style="margin-top:12px">
-<a href="#home">Back to Top ↑</a>
-</p>
+<h3>LAKSHAY EXCHANGE</h3>
+<p>Photography | Making Memories</p>
+<p>WhatsApp: 8766340703</p>
+<p>© 2026 Lakshay Exchange. All Rights Reserved.</p>
 </footer>
+
+<a class="float-wa" href="https://wa.me/918766340703" aria-label="WhatsApp">☏</a>
+
+<script>
+function sendFeedback(event){
+event.preventDefault();
+
+const name=document.getElementById("customerName").value.trim();
+const rating=document.getElementById("rating").value;
+const message=document.getElementById("message").value.trim();
+
+const text="Lakshay Exchange - Customer Feedback\n"+
+"Name: "+name+"\n"+
+"Rating: "+rating+"\n"+
+"Feedback: "+message;
+
+const url="https://wa.me/918766340703?text="+encodeURIComponent(text);
+window.open(url,"_blank");
+}
+</script>
 
 </body>
 </html>
